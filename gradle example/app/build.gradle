@@ -1,0 +1,25 @@
+plugins {
+    id 'java'
+    id 'application' // Make sure this is included
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.0'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+// This is the part that sets the main class to run
+application {
+    mainClass = 'org.example.App' // Ensure this is 'org.example.App' if you're running 'App.java'
+}
+
